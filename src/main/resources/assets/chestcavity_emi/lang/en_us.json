@@ -1,0 +1,11 @@
+{
+  "emi.category.chestcavity_emi.chest_cavity_type": "Chest Cavity Type",
+  "jei.category.chestcavity_emi.chest_cavity_type": "Chest Cavity Type",
+  "chestcavity_emi.entity_count": "%s entities",
+  "chestcavity_emi.entity_page_count": "%s/%s · %s entities",
+  "chestcavity_emi.entity_page_hint": "%s/%s · %s entities, use the page controls to continue",
+  "chestcavity_emi.organs": "Organs",
+  "chestcavity_emi.openers": "Chest openers",
+  "chestcavity_emi.entities": "Entities",
+  "chestcavity_emi.no_entities": "No renderable entities"
+}

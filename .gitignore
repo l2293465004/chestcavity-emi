@@ -1,0 +1,17 @@
+.gradle/
+build/
+run/
+run-data/
+out/
+output/
+tmp/
+temp/
+.idea/
+*.iml
+eclipse/
+mcmodsrepo/
+local.properties
+libs/
+*.log
+.vscode/
+.DS_Store

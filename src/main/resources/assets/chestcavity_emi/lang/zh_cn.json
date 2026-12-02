@@ -1,0 +1,11 @@
+{
+  "emi.category.chestcavity_emi.chest_cavity_type": "胸腔类型",
+  "jei.category.chestcavity_emi.chest_cavity_type": "胸腔类型",
+  "chestcavity_emi.entity_count": "%s 个生物",
+  "chestcavity_emi.entity_page_count": "%s/%s · 共%s个生物",
+  "chestcavity_emi.entity_page_hint": "%s/%s · 共%s个生物，翻页可继续查看",
+  "chestcavity_emi.organs": "器官",
+  "chestcavity_emi.openers": "开胸器",
+  "chestcavity_emi.entities": "生物",
+  "chestcavity_emi.no_entities": "没有可渲染的生物"
+}
